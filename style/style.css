@@ -455,31 +455,31 @@ h3{
   font-size: 18px;
   cursor: pointer;
 }
-.foot{
+.Foot{
     width: 100%;
     height: 173px;
     display: flex;
     align-items: flex-end;
 }
-.foot div{
+.Foot div{
     width: 95%;
     height: 50%;
     margin-left: 35px;
     display: flex;
     align-items: center;
 }
-.foot div p{
+.Foot div p{
     padding: 0px 20px 0 0;
     color: #ffffff;
     font-size: 16px;
 }
-.foot div a{
+.Foot div a{
     color: #ffffff;
 }
-.foot div a:hover{
+.Foot div a:hover{
     color: #ffffff;
     text-decoration: underline;
 }
-.foot div .glob{
+.Foot div .glob{
     margin-left: 550px;
 }
