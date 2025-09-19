@@ -48,13 +48,13 @@ a:hover {
     height: 100%;
 }
 
-.logo {
+.Logo {
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.logo div {
+.Logo div {
     width: 30px;
     height: 29px;
 }
