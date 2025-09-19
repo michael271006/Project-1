@@ -369,18 +369,20 @@ button:hover {
 
 .last {
     margin-top: 104px;
-    background-color:#191919;
+    background-color: #191919;
     width: 100%;
     height: 700px;
 }
-.last .end{
+
+.last .end {
     /* background-color: #ff6900; */
     width: 94%;
     height: 75%;
     margin: auto;
     display: flex;
 }
-.end1{
+
+.end1 {
     /* background-color: black; */
     width: 100%;
     height: 90%;
@@ -388,98 +390,122 @@ button:hover {
     display: flex;
     gap: 10px;
 }
-.en{
+
+.en {
     /* background-color: aqua; */
     height: 100%;
     width: 304px;
 }
-.en ul{
+
+.en ul {
     display: flex;
     flex-direction: column;
     margin-top: 10px;
 }
-h3{
+
+h3 {
     color: #ffffff;
 }
-.lks{
+
+.lks {
     padding: 0;
     color: #898989;
 }
-.lks:hover{
+
+.lks:hover {
     color: #898989;
     text-decoration: underline;
 }
-.frm{
-    padding-left:60px;
+
+.frm {
+    padding-left: 60px;
     width: 33%;
     margin: auto;
     display: flex;
     flex-direction: column;
 }
-.frm h3{
+
+.frm h3 {
     margin-bottom: 15px;
 }
-.frm i{
+
+.frm i {
     margin: 0 25px 0 -2px;
-  font-size: 27px;
+    font-size: 27px;
 }
-.logos{
+
+.logos {
     width: 100%;
-   height: 10%;    
+    height: 10%;
 }
+
 .email-box {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border: 1px solid #ffffff;
-  border-radius: 12px;
-  padding: 15px 15px;
-  width: 320px;
-  background: transparent;
-  color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    padding: 15px 15px;
+    width: 320px;
+    background: transparent;
+    color: #ffffff;
 }
 
 .email-box input {
-  border: none;
-  outline: none;
-  background: transparent;
-  font-size: 16px;
-  color: #ffffff;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #ffffff;
 }
 
 .email-box input::placeholder {
-  color: #ffffff;
+    color: #ffffff;
 }
 
 .email-box i {
-  font-size: 18px;
-  cursor: pointer;
+    font-size: 18px;
+    cursor: pointer;
 }
-.Foot{
+
+.Foot {
     width: 100%;
     height: 173px;
     display: flex;
     align-items: flex-end;
+
 }
-.Foot div{
+
+.Foot div {
     width: 95%;
     height: 50%;
     margin-left: 35px;
     display: flex;
     align-items: center;
 }
-.Foot div p{
+
+.Foot div p {
     padding: 0px 20px 0 0;
     color: #ffffff;
     font-size: 16px;
 }
-.Foot div a{
+
+.Foot div a {
     color: #ffffff;
 }
-.Foot div a:hover{
+
+.Foot div a:hover {
     color: #ffffff;
     text-decoration: underline;
 }
-.Foot div .glob{
+
+.Foot div .glob {
     margin-left: 550px;
+}
+
+.space {
+    background-color: #898989;
+    width: 90%;
+    height: 2px;
+
 }
