@@ -65,14 +65,14 @@ img {
     border-radius: 11.3px;
 }
 
-.link {
+.Link {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
 }
 
-.link ul {
+.Link ul {
     display: flex;
     gap: 50px;
 }
@@ -87,13 +87,13 @@ img {
     height: 100%;
 }
 
-.link2 {
+.Link2 {
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.link2 ul {
+.Link2 ul {
     display: flex;
     gap: 50px;
 }
@@ -113,7 +113,7 @@ img {
     transition: 0.4s;
 }
 
-.box {
+.Search {
     height: 100%;
     width: 30%;
     gap: 45px;
