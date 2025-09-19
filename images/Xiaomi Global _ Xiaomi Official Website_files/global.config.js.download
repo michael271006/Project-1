@@ -1,0 +1,19 @@
+window.__LOCAL_CONFIG__ = {
+  env : "pro",
+  stat: {
+    cookiePolicyLevel : "high",
+    cookieDefaultOnCat: "0:",
+    cookieDomain      : ".mi.com"
+  },
+  trustArcSite: "",
+  trustArcLang: "en",
+  wwwSite     : {
+    pc: "//www.mi.com/global"
+  },
+  goSite : "//go.buy.mi.com/global",
+  local  : "global",
+  buySite: {
+    pc: "//buy.mi.com/global"
+  },
+  isToC: false
+}
